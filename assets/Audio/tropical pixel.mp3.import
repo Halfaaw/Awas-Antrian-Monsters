@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bluea7444lysi"
+path="res://.godot/imported/tropical pixel.mp3-39bb7cd4c256251f91895c6a858191e2.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/tropical pixel.mp3"
+dest_files=["res://.godot/imported/tropical pixel.mp3-39bb7cd4c256251f91895c6a858191e2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

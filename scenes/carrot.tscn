@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://da5n00j3l2gmr"]
+
+[ext_resource type="Script" uid="uid://dxqvlirppk6wg" path="res://scripts/crops.gd" id="1_wql3v"]
+[ext_resource type="Texture2D" uid="uid://bfhyk3e6do5a1" path="res://assets/Crops/carrots/carrot_01.png" id="2_wql3v"]
+[ext_resource type="Texture2D" uid="uid://cqbs6v1ks12ke" path="res://assets/Crops/carrots/carrot_02.png" id="3_shfyt"]
+[ext_resource type="Texture2D" uid="uid://b2btoaowox4ay" path="res://assets/Crops/carrots/carrot_03.png" id="4_6qnir"]
+[ext_resource type="Texture2D" uid="uid://yleil572831j" path="res://assets/Crops/carrots/carrot_04.png" id="5_fn2tn"]
+[ext_resource type="Texture2D" uid="uid://plxu2mxhnf32" path="res://assets/Crops/carrots/carrot_05.png" id="6_1l4ui"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_87s8a"]
+size = Vector2(13.08371, 8.4529915)
+
+[node name="Carrot" type="StaticBody2D" unique_id=1207789884 groups=["carryable", "interactable"]]
+position = Vector2(55, 16)
+script = ExtResource("1_wql3v")
+growth_stages = Array[Texture2D]([ExtResource("2_wql3v"), ExtResource("3_shfyt"), ExtResource("4_6qnir"), ExtResource("5_fn2tn"), ExtResource("6_1l4ui")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=641136572]
+texture = ExtResource("4_6qnir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1300303864]
+position = Vector2(0.99999976, 0.99999976)
+rotation = 0.6981317
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_87s8a")

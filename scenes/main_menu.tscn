@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cs714u8en4s0l"]
+
+[ext_resource type="Script" uid="uid://c2ty4pt7hlhog" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://ce3v12einqugw" path="res://assets/UI/Main Menu/sound_on.png" id="2_5dd4i"]
+[ext_resource type="Texture2D" uid="uid://yc4crg8oty42" path="res://assets/UI/Main Menu/menu_background.png" id="2_bqqt6"]
+[ext_resource type="AudioStream" uid="uid://bmrs5sqcbevp0" path="res://assets/Audio/Hawaiian Breeze.mp3" id="3_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://ci7t8np6kk6o3" path="res://assets/UI/Main Menu/sound_on_hover.png" id="3_lgwnu"]
+[ext_resource type="Texture2D" uid="uid://broctdfp6aaf2" path="res://assets/UI/Main Menu/sound_muted.png" id="4_flqon"]
+[ext_resource type="Texture2D" uid="uid://bniqw6yjcrsmk" path="res://assets/UI/Main Menu/sound_muted_hover.png" id="5_rcqid"]
+[ext_resource type="Texture2D" uid="uid://lpc0cl5f8gqh" path="res://assets/UI/Main Menu/play_normal.png" id="7_1ajci"]
+[ext_resource type="Texture2D" uid="uid://cw33wywcowyf8" path="res://assets/UI/game_title.png" id="7_lgwnu"]
+[ext_resource type="Texture2D" uid="uid://dldcj6ofpovcm" path="res://assets/UI/Main Menu/play_pressed.png" id="8_7b55j"]
+[ext_resource type="Texture2D" uid="uid://bfbocaamlt80j" path="res://assets/UI/Main Menu/play_hover.png" id="9_5pajh"]
+
+[node name="MainMenu" type="Control" unique_id=1894664844]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ekxnf")
+sound_on_normal = ExtResource("2_5dd4i")
+sound_on_hover = ExtResource("3_lgwnu")
+sound_off_normal = ExtResource("4_flqon")
+sound_off_hover = ExtResource("5_rcqid")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1153469950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.0
+offset_right = 1241.0
+offset_bottom = 679.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bqqt6")
+
+[node name="GameTitle" type="TextureRect" parent="." unique_id=1015998846]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 390.0
+offset_top = 142.0
+offset_right = 514.0
+offset_bottom = 192.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(4, 4)
+texture = ExtResource("7_lgwnu")
+
+[node name="PlayButton" type="TextureButton" parent="." unique_id=124697508]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 419.0
+offset_right = 592.0
+offset_bottom = 459.0
+scale = Vector2(3.5, 3.5)
+texture_normal = ExtResource("7_1ajci")
+texture_pressed = ExtResource("8_7b55j")
+texture_hover = ExtResource("9_5pajh")
+
+[node name="SoundButton" type="TextureButton" parent="." unique_id=506050354]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 637.0
+offset_right = 69.0
+offset_bottom = 677.0
+scale = Vector2(2, 2)
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1494021687]
+stream = ExtResource("3_bqqt6")
+autoplay = true
+bus = &"Music"

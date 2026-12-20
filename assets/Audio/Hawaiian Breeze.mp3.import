@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bmrs5sqcbevp0"
+path="res://.godot/imported/Hawaiian Breeze.mp3-25ab5b25fb9aec6e421328363a3284d4.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/Hawaiian Breeze.mp3"
+dest_files=["res://.godot/imported/Hawaiian Breeze.mp3-25ab5b25fb9aec6e421328363a3284d4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

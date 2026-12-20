@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://uacn26mw1pl1"]
+
+[ext_resource type="PackedScene" uid="uid://1jo7eyjmptkf" path="res://scenes/player.tscn" id="1_hddm4"]
+[ext_resource type="PackedScene" uid="uid://brqdodbuhxed1" path="res://scenes/beetroot.tscn" id="2_qchbg"]
+[ext_resource type="PackedScene" uid="uid://da5n00j3l2gmr" path="res://scenes/carrot.tscn" id="3_kddj0"]
+
+[node name="Playground" type="Node2D" unique_id=507251064]
+
+[node name="Player" parent="." unique_id=1091631715 instance=ExtResource("1_hddm4")]
+position = Vector2(549, 231)
+
+[node name="Beetroot" parent="." unique_id=1207789884 instance=ExtResource("2_qchbg")]
+position = Vector2(629, 249)
+scale = Vector2(2, 2)
+
+[node name="Carrot" parent="." unique_id=279169798 instance=ExtResource("3_kddj0")]
+position = Vector2(645, 325)
+scale = Vector2(2, 2)

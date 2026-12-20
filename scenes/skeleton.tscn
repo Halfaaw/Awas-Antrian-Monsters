@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://c43bu45gfr5ye"]
+
+[ext_resource type="Script" uid="uid://b68upaapf7e78" path="res://scripts/customer.gd" id="1_ivqcw"]
+[ext_resource type="Texture2D" uid="uid://b52mnhd57sqio" path="res://assets/NPC/skeleton/skeleton_idle_strip6.png" id="1_txkty"]
+[ext_resource type="Texture2D" uid="uid://cgc7dsnqgnb5n" path="res://assets/Crops/beetroot/beetroot_05.png" id="2_i0f3v"]
+[ext_resource type="Texture2D" uid="uid://c4fk78l0slypn" path="res://assets/NPC/skeleton/skeleton_walk_strip8.png" id="2_ivqcw"]
+[ext_resource type="Texture2D" uid="uid://plxu2mxhnf32" path="res://assets/Crops/carrots/carrot_05.png" id="3_xrus2"]
+[ext_resource type="Texture2D" uid="uid://cyf51hwqc471n" path="res://assets/UI/Marah/happiness_01.png" id="4_w4hcs"]
+[ext_resource type="Texture2D" uid="uid://djjhawensp13w" path="res://assets/Tools/sword.png" id="4_xrus2"]
+[ext_resource type="Texture2D" uid="uid://cp00nflc8qhrs" path="res://assets/UI/Marah/happiness_02.png" id="5_haw2w"]
+[ext_resource type="Texture2D" uid="uid://7ttrakxgnpyt" path="res://assets/UI/Marah/happiness_03.png" id="6_i0f3v"]
+[ext_resource type="Texture2D" uid="uid://brwabdlov4hed" path="res://assets/UI/Marah/happiness_04.png" id="7_xrus2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnirc"]
+atlas = ExtResource("1_txkty")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pgwy"]
+atlas = ExtResource("1_txkty")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssl1b"]
+atlas = ExtResource("1_txkty")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4hcs"]
+atlas = ExtResource("1_txkty")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_haw2w"]
+atlas = ExtResource("1_txkty")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i0f3v"]
+atlas = ExtResource("1_txkty")
+region = Rect2(480, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrus2"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7e1v2"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjsi3"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nhjk"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghshk"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e85v8"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(480, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f63t1"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(576, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v6rpr"]
+atlas = ExtResource("2_ivqcw")
+region = Rect2(672, 0, 96, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fclkf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnirc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pgwy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssl1b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4hcs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_haw2w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i0f3v")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrus2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7e1v2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rjsi3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nhjk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ghshk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e85v8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f63t1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v6rpr")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 7.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0uv0p"]
+radius = 6.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7e1v2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_w4hcs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_haw2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i0f3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_xrus2")
+}],
+"loop": 0,
+"name": &"happiness",
+"speed": 1.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_87s8a"]
+radius = 7.0
+
+[node name="Skeleton" type="CharacterBody2D" unique_id=654525475 groups=["customer"]]
+script = ExtResource("1_ivqcw")
+customer_name = "Skeleton"
+beetroot_icon = ExtResource("2_i0f3v")
+carrot_icon = ExtResource("3_xrus2")
+sword_icon = ExtResource("4_xrus2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=579641163]
+sprite_frames = SubResource("SpriteFrames_fclkf")
+animation = &"walk"
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=708124387]
+collision_layer = 17
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1830954674]
+shape = SubResource("CircleShape2D_0uv0p")
+
+[node name="OrderLabel" type="Label" parent="." unique_id=2133583868]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="PatienceSprite" type="AnimatedSprite2D" parent="." unique_id=421141912]
+position = Vector2(0, -13.000001)
+scale = Vector2(0.75000006, 0.68749994)
+sprite_frames = SubResource("SpriteFrames_7e1v2")
+animation = &"happiness"
+
+[node name="OrderIcon" type="TextureRect" parent="." unique_id=166826582]
+offset_left = 6.0
+offset_top = -17.0
+offset_right = 15.0
+offset_bottom = -8.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=484953447]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_87s8a")
+debug_color = Color(0.9582705, 9.62615e-08, 0.5306957, 0.41960785)
